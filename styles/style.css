@@ -20,13 +20,14 @@ html {
 }
 
 .drawing-container {
-    width: calc(16*2rem);
+    width: calc(16*2rem + 2px);
     display: flex;
     flex-wrap: wrap;
+    border: 1px solid rgba(0, 0, 0, 0.45);
 }
 
 .drawing-pixel {
-    border: 1px solid rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.055);
     width: 2rem;
     height: 2rem;
 }
