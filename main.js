@@ -1,4 +1,5 @@
 const drawingContainer = document.querySelector('.drawing-container');
+const clearButton = document.querySelector('#clear-grid');
 
 const WIDTH = 16
 const HEIGHT = 16
@@ -13,5 +14,13 @@ document.addEventListener('DOMContentLoaded', () => {
             pixelDiv.classList.add('colored');
         });
         drawingContainer.appendChild(pixelDiv);
+    }
+})
+
+clearButton.addEventListener('click', () => {
+    for (pixelDiv of drawingContainer.children) {
+        if(pixelDiv.classList.contains('colored')) {
+            pixelDiv.classList.remove('colored');
+        }
     }
 })
