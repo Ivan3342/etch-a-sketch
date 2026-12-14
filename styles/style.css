@@ -35,3 +35,7 @@ html {
 .controls-container {
     border: 1px solid green;
 }
+
+.colored {
+    background-color: black;
+}
