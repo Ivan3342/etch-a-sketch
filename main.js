@@ -4,9 +4,10 @@ const gridSizeButton = document.querySelector('#grid-size');
 
 let gridWidth = 16;
 let gridHeight = 16;
-const GRID_SIZE = gridWidth * gridHeight;
 
-const redrawGrid = (GRID_SIZE) => {
+const redrawGrid = (gridWidth, gridHeight) => {
+    const GRID_SIZE = gridWidth * gridHeight
+    drawingContainer.style.width = `calc(${gridWidth}*1.5rem + 2px)`;
     drawingContainer.innerHTML = '';
     for (let i = 0; i < GRID_SIZE; i++) {
         let pixelDiv = document.createElement('div');
@@ -19,7 +20,7 @@ const redrawGrid = (GRID_SIZE) => {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    redrawGrid(GRID_SIZE)
+    redrawGrid(gridWidth, gridHeight)
 })
 
 clearButton.addEventListener('click', () => {
@@ -31,9 +32,8 @@ clearButton.addEventListener('click', () => {
 })
 
 gridSizeButton.addEventListener('click', () => {
-    let tempWidth = prompt('Grid width: ');
-    let tempHeight = prompt('Grid height: ');
-    const TEMP_GRID_SIZE = tempWidth * tempHeight
+    let gridWidth = prompt('Grid width: ');
+    let gridHeight = prompt('Grid height: ');
     if (gridWidth > 100) {
         alert('Maximum grid width is 100 px!');
     }
@@ -47,6 +47,6 @@ gridSizeButton.addEventListener('click', () => {
         alert('Minimum grid height is 2 px!');
     }
     else {
-        redrawGrid(TEMP_GRID_SIZE);
+        redrawGrid(gridWidth, gridHeight);
     }
 })

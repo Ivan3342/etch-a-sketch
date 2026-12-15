@@ -20,7 +20,7 @@ html {
 }
 
 .drawing-container {
-    width: calc(16*2rem + 2px);
+    width: calc(16*1.5rem + 2px);
     display: flex;
     flex-wrap: wrap;
     border: 1px solid rgba(0, 0, 0, 0.45);
@@ -28,8 +28,8 @@ html {
 
 .drawing-pixel {
     border: 1px solid rgba(0, 0, 0, 0.055);
-    width: 2rem;
-    height: 2rem;
+    width: 1.5rem;
+    height: 1.5rem;
 }
 
 .controls-container {
